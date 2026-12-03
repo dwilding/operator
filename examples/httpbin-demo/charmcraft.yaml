@@ -6,7 +6,7 @@ platforms:
 
 name: httpbin-demo
 title: |
-  httpbin-demo
+  httpbin-demo changed
 description: |
   A Kubernetes charm for kennethreitz/httpbin that demonstrates how to restart the workload when a configuration option changes.
 summary: |

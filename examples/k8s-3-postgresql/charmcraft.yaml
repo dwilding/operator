@@ -2,7 +2,7 @@
 # See https://documentation.ubuntu.com/charmcraft/stable/reference/files/charmcraft-yaml-file/
 type: charm
 name: fastapi-demo
-title: Web Server Demo
+title: Web Server Demo changed
 summary: A demo charm that operates a small Python FastAPI server.
 description: |
   This charm demonstrates how to write a Kubernetes charm with Ops.
